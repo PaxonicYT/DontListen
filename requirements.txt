@@ -1,0 +1,4 @@
+PyMuPDF>=1.24.0
+Pillow>=10.0.0
+# Optional: OCR support (also requires Tesseract system package)
+# pytesseract>=0.3.10
